@@ -274,25 +274,25 @@ function createFloatingShapes(THREE, sceneGroup) {
       geometry: new THREE.IcosahedronGeometry(0.78, 0),
       colour: CONFIG.colours[0],
       desktopPosition: { x: 3.2, y: 2, z: -1.5 },
-      mobilePosition: { x: -1.2, y: 5.15, z: -1.5 },
+      mobilePosition: { x: -1.25, y: 5.15, z: -1.5 },
     },
     {
       geometry: new THREE.TorusGeometry(0.62, 0.12, 8, 24),
       colour: CONFIG.colours[1],
       desktopPosition: { x: 5.2, y: 1.1, z: -2 },
-      mobilePosition: { x: 1.2, y: 5.15, z: -2 },
+      mobilePosition: { x: 1.25, y: 5.15, z: -2 },
     },
     {
       geometry: new THREE.OctahedronGeometry(0.72),
       colour: CONFIG.colours[2],
       desktopPosition: { x: 3.2, y: -1.8, z: -1 },
-      mobilePosition: { x: -1.2, y: -5.15, z: -1 },
+      mobilePosition: { x: -0.45, y: 4.55, z: -1 },
     },
     {
       geometry: new THREE.TorusGeometry(0.46, 0.09, 8, 20),
       colour: CONFIG.colours[3],
       desktopPosition: { x: 5.2, y: -2.1, z: -2.5 },
-      mobilePosition: { x: 1.2, y: -5.15, z: -2.5 },
+      mobilePosition: { x: 0.45, y: 4.55, z: -2.5 },
     },
   ];
 
