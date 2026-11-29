@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Utkarsh Singh Chandel | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true">
+      <span class="scroll-progress-fill"></span>
+    </div>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <!-- EDIT: change the short name shown in the navbar. -->
+        <a class="navbar-logo gradient-text" href="#home">Utkarsh</a>
+        <input
+          class="menu-toggle"
+          type="checkbox"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-controls="primary-navigation"
+        >
+        <label class="menu-button" for="menu-toggle">
+          <span class="sr-only">Toggle navigation menu</span>
+          <span class="menu-button-lines" aria-hidden="true"></span>
+        </label>
+        <ul class="nav-links" id="primary-navigation">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section id="home" class="section hero" aria-labelledby="home-heading">
+        <div id="bg3d" aria-hidden="true"></div>
+        <!-- EDIT: update the profile photo and skill badges as needed. -->
+        <div class="hero-visual" aria-label="Profile photo and skill highlights">
+          <div class="hero-photo-ring">
+            <!-- EDIT: replace this photo if you update your profile image. -->
+            <img
+              class="hero-photo"
+              src="assets/images/profile.jpg"
+              alt="Utkarsh Singh Chandel"
+            >
+          </div>
+          <span class="hero-badge hero-badge-python">Python</span>
+          <span class="hero-badge hero-badge-web">Web Dev</span>
+          <span class="hero-badge hero-badge-ai">AI Agents</span>
+        </div>
+        <div class="hero-content">
+          <!-- EDIT: update your name and designation here. -->
+          <p class="hero-greeting">Hi, I'm <span aria-hidden="true">👋</span></p>
+          <h1 id="home-heading" class="hero-title gradient-text">Utkarsh Singh Chandel</h1>
+          <p class="hero-role">AI Developer <span aria-hidden="true">|</span> BCA Student <span aria-hidden="true">|</span> Software Development Enthusiast</p>
+          <!-- EDIT: update this tagline as your professional focus develops. -->
+          <p class="hero-tagline">Building Intelligent Solutions with AI &amp; Code.</p>
+          <!-- EDIT: update this introduction as your interests and work develop. -->
+          <p class="hero-intro">
+            I am a BCA student passionate about Artificial Intelligence,
+            Software Development, Web Development and Automation. I enjoy
+            building practical applications that solve real-world problems.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="assets/resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-heading">
+        <h2 id="about-heading" class="section-title section-title-accent">About Me</h2>
+        <div class="about-layout">
+          <article class="card about-card">
+            <p>
+              <!-- EDIT: update this About Me text as your focus develops. -->
+              I am a 2nd-year BCA student at CSJM University, passionate about
+              Artificial Intelligence, Software Development, Web Development
+              and Automation. I enjoy exploring emerging technologies and
+              building practical applications that solve real-world problems.
+              My interests include AI agents, intelligent applications,
+              automation systems and modern web technologies.
+            </p>
+            <div class="interest-row">
+              <h3>Interests</h3>
+              <ul class="interest-tags" aria-label="Professional interests">
+                <li>Artificial Intelligence</li>
+                <li>AI Agents &amp; Agentic AI</li>
+                <li>Software Engineering</li>
+                <li>Full Stack Development</li>
+                <li>Automation</li>
+                <li>Emerging Technologies</li>
+                <li>Open Source Development</li>
+              </ul>
+            </div>
+          </article>
+          <div class="about-stats" aria-label="Quick facts">
+            <!-- EDIT: update these facts as your studies and projects change. -->
+            <article class="card stat-card stat-card-purple">
+              <p class="stat-value">2nd Year</p>
+              <p class="stat-label">BCA</p>
+            </article>
+            <article class="card stat-card stat-card-pink">
+              <p class="stat-value">5</p>
+              <p class="stat-label">Projects in progress or planned</p>
+            </article>
+            <article class="card stat-card stat-card-blue">
+              <p class="stat-value">AI</p>
+              <p class="stat-label">Main Interest</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="section-title section-title-accent">Technical Skills</h2>
+        <!-- EDIT: update the skill categories and pills as your skills develop. -->
+        <div class="skills-grid">
+          <article class="card skill-card skill-card-python">
+            <span class="skill-icon" aria-hidden="true">⌘</span>
+            <h3>Programming Languages</h3>
+            <ul class="skill-pills">
+              <li>Python <span>Learning / Building</span></li>
+              <li>C <span>Knowledge</span></li>
+              <li>C++ <span>Knowledge</span></li>
+            </ul>
+          </article>
+          <article class="card skill-card skill-card-html">
+            <span class="skill-icon" aria-hidden="true">🌐</span>
+            <h3>Web Development</h3>
+            <ul class="skill-pills">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript Basics</li>
+              <li>Responsive Web Design</li>
+              <li>Frontend Fundamentals</li>
+            </ul>
+          </article>
+          <article class="card skill-card skill-card-javascript">
+            <span class="skill-icon" aria-hidden="true">✦</span>
+            <h3>AI &amp; Automation</h3>
+            <ul class="skill-pills">
+              <li>AI Agent Building</li>
+              <li>Prompt Engineering</li>
+              <li>Generative AI Tools</li>
+              <li>AI-powered Application Development</li>
+              <li>Agentic AI Concepts</li>
+              <li>Workflow Automation</li>
+              <li>API Integration</li>
+            </ul>
+          </article>
+          <article class="card skill-card skill-card-tools">
+            <span class="skill-icon" aria-hidden="true">🛠</span>
+            <h3>Tools &amp; Technologies</h3>
+            <ul class="skill-pills">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Visual Studio Code</li>
+              <li>Antigravity IDE</li>
+              <li>Lovable</li>
+              <li>Supabase</li>
+              <li>Google Colab</li>
+              <li>n8n</li>
+              <li>AI Development Tools</li>
+            </ul>
+          </article>
+          <article class="card skill-card skill-card-additional">
+            <span class="skill-icon" aria-hidden="true">✧</span>
+            <h3>Additional Skills</h3>
+            <ul class="skill-pills">
+              <li>10-Finger Typing</li>
+              <li>Technical Research</li>
+              <li>Problem Solving</li>
+              <li>Team Collaboration</li>
+              <li>Event Volunteering</li>
+              <li>Learning New Technologies</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="section-title section-title-accent">Featured Projects</h2>
+        <!-- EDIT: update this introduction as your project portfolio develops. -->
+        <p class="projects-subtitle">A selection of applications in progress, built locally, or in the design and planning stages.</p>
+        <!-- EDIT: update project names, descriptions, statuses and features as they change. -->
+        <div class="projects-grid">
+          <article class="card project-card project-card-purple">
+            <div class="project-art project-art-purple" aria-hidden="true"><span>S</span></div>
+            <div class="project-content">
+              <span class="project-status status-ongoing">Ongoing</span>
+              <p class="project-category">College Management Platform</p>
+              <h3>StudentHub Pro 2.0</h3>
+              <p class="project-description">An all-in-one college management platform designed to simplify academic activities for students, faculty and administrators.</p>
+              <ul class="project-tags" aria-label="Key features">
+                <li>Student Portal</li><li>Faculty Portal</li><li>Attendance Management</li>
+                <li>Online Quiz System</li><li>Notes Sharing</li><li>Project and File Sharing</li>
+                <li>Faculty Verification</li><li>Admin Dashboard</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card project-card project-card-pink">
+            <div class="project-art project-art-pink" aria-hidden="true"><span>S</span></div>
+            <div class="project-content">
+              <span class="project-status status-built">Built Locally</span>
+              <p class="project-category">Artificial Intelligence / NLP</p>
+              <h3>SentimentAI</h3>
+              <p class="project-description">An AI-based sentiment and emotion analysis application designed to analyze text and identify sentiment patterns.</p>
+              <ul class="project-tags" aria-label="Key features">
+                <li>VADER Sentiment Scoring</li><li>Emotion Classification</li>
+                <li>Aspect-Based Sentiment Analysis (ABSA)</li><li>Batch Analysis</li>
+                <li>Analysis History</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card project-card project-card-blue">
+            <div class="project-art project-art-blue" aria-hidden="true"><span>A</span></div>
+            <div class="project-content">
+              <span class="project-status status-design">System Design Phase</span>
+              <p class="project-category">AI &amp; Cybersecurity</p>
+              <h3>AgentShield AI</h3>
+              <p class="project-description">An AI-powered agent security platform focused on controlled tool execution and secure AI interactions.</p>
+              <ul class="project-tags" aria-label="Key features">
+                <li>Local-first Architecture</li><li>Gemini AI Integration</li>
+                <li>PDF/DOCX/TXT Support</li><li>Controlled Tool Execution</li>
+                <li>Email/Password Authentication</li><li>Google Authentication</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card project-card project-card-pink">
+            <div class="project-art project-art-pink" aria-hidden="true"><span>S</span></div>
+            <div class="project-content">
+              <span class="project-status status-planning">Planning / Architecture</span>
+              <p class="project-category">AI / Personal Safety</p>
+              <h3>SafeWalk</h3>
+              <p class="project-description">An intelligent personal safety platform focused on safer route planning and safety assistance.</p>
+              <ul class="project-tags" aria-label="Key features">
+                <li>Smart Route Planning</li><li>Safety Intelligence</li>
+                <li>Check-in Scheduler</li><li>Notifications</li>
+                <li>Security-focused Backend Architecture</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card project-card project-card-yellow">
+            <div class="project-art project-art-yellow" aria-hidden="true"><span>O</span></div>
+            <div class="project-content">
+              <span class="project-status status-planning">Planning</span>
+              <p class="project-category">Productivity / Opportunity Management</p>
+              <h3>OpportunityHub</h3>
+              <p class="project-description">An all-in-one opportunity and productivity management platform designed to help users organize opportunities, tasks, deadlines and collaboration.</p>
+              <ul class="project-tags" aria-label="Key features">
+                <li>Opportunity Tracking</li><li>Deadline Countdown</li><li>Kanban Board</li>
+                <li>Personal Planner</li><li>AI Assistant</li><li>Team Collaboration</li>
+                <li>Import / Export</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <!-- Add real project links when available:
+        <div class="project-actions">
+          <a class="btn btn-outline btn-small" href="REAL_REPOSITORY_URL" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn btn-outline btn-small" href="REAL_DEMO_URL" target="_blank" rel="noopener noreferrer">Live Demo</a>
+        </div>
+        -->
+        <div class="projects-more">
+          <a class="btn btn-primary" href="https://github.com/utkarshsingh00712" target="_blank" rel="noopener noreferrer">More on GitHub</a>
+        </div>
+      </section>
+
+      <section id="training" class="section" aria-labelledby="training-heading">
+        <h2 id="training-heading" class="section-title section-title-accent">Workshops &amp; Training</h2>
+        <!-- EDIT: update these workshops and training descriptions as needed. -->
+        <div class="training-grid">
+          <article class="card training-card skill-card skill-card-python">
+            <span class="training-icon" aria-hidden="true">✦</span>
+            <h3>ChatGPT Workshop</h3>
+            <p>AI tools and ChatGPT learning</p>
+          </article>
+          <article class="card training-card skill-card skill-card-html">
+            <span class="training-icon" aria-hidden="true">⌘</span>
+            <h3>Full Stack Development</h3>
+            <p>Web development training</p>
+          </article>
+          <article class="card training-card skill-card skill-card-javascript">
+            <span class="training-icon" aria-hidden="true">✍</span>
+            <h3>Prompt Engineering</h3>
+            <p>Prompt writing and AI interaction</p>
+          </article>
+          <article class="card training-card skill-card skill-card-tools">
+            <span class="training-icon" aria-hidden="true">⚙</span>
+            <h3>Automation Guy - Agentic AI Workshop</h3>
+            <p>Completed Days 1-5</p>
+          </article>
+          <article class="card training-card skill-card skill-card-additional">
+            <span class="training-icon" aria-hidden="true">🐍</span>
+            <h3>Python Workshop</h3>
+            <p>5-day workshop, School of Basic Science</p>
+          </article>
+          <article class="card training-card skill-card skill-card-cpp">
+            <span class="training-icon" aria-hidden="true">◎</span>
+            <h3>GDG Kanpur Event</h3>
+            <p>Google Developer Group community event</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="certificates" class="section" aria-labelledby="certificates-heading">
+        <h2 id="certificates-heading" class="section-title section-title-accent">Certificates &amp; Achievements</h2>
+        <!-- EDIT: add a real certificate image or PDF when you have one. -->
+        <div class="certificate-grid">
+          <article class="card certificate-card skill-card-python">
+            <span class="certificate-icon" aria-hidden="true">▤</span>
+            <h3>ChatGPT Workshop Certificate</h3>
+            <p class="certificate-note">Certificate image coming soon</p>
+          </article>
+          <article class="card certificate-card skill-card-html">
+            <span class="certificate-icon" aria-hidden="true">▤</span>
+            <h3>Full Stack Development Certificate</h3>
+            <p class="certificate-note">Certificate image coming soon</p>
+          </article>
+          <article class="card certificate-card skill-card-javascript">
+            <span class="certificate-icon" aria-hidden="true">▤</span>
+            <h3>Prompt Engineering Certificate</h3>
+            <p class="certificate-note">Certificate image coming soon</p>
+          </article>
+          <article class="card certificate-card skill-card-tools">
+            <span class="certificate-icon" aria-hidden="true">▤</span>
+            <h3>My Bharat Quiz Certificate</h3>
+            <p class="certificate-note">Certificate image coming soon</p>
+          </article>
+          <article class="card certificate-card skill-card-additional">
+            <span class="certificate-icon" aria-hidden="true">▤</span>
+            <h3>SPIRIT 3.0 Certificate</h3>
+            <p class="certificate-note">Certificate image coming soon</p>
+          </article>
+          <article class="card certificate-card skill-card-cpp">
+            <span class="certificate-icon" aria-hidden="true">▤</span>
+            <h3>Automation Guy - Agentic AI Workshop</h3>
+            <p class="certificate-note">Certificate image coming soon</p>
+          </article>
+          <article class="card certificate-card skill-card-pink">
+            <span class="certificate-icon" aria-hidden="true">▤</span>
+            <h3>Python Workshop Certificate</h3>
+            <p class="certificate-note">Certificate image coming soon</p>
+            <p class="certificate-detail">If issued</p>
+          </article>
+          <article class="card certificate-card skill-card-blue">
+            <span class="certificate-icon" aria-hidden="true">▤</span>
+            <h3>TechAlpha AI Internship Offer Letter</h3>
+            <p class="certificate-note">Certificate image coming soon</p>
+          </article>
+        </div>
+        <!-- Example when you add a real certificate file:
+        <a class="btn btn-outline btn-small" href="assets/certificates/REAL_CERTIFICATE_FILE.pdf" target="_blank" rel="noopener noreferrer">View certificate</a>
+        -->
+      </section>
+
+      <section id="education" class="section" aria-labelledby="education-heading">
+        <h2 id="education-heading" class="section-title section-title-accent">Education</h2>
+        <!-- EDIT: update these education details when they change. -->
+        <div class="education-timeline">
+          <article class="card education-card">
+            <span class="education-dot" aria-hidden="true"></span>
+            <div class="education-entry">
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p>CSJM University</p>
+              <p class="education-detail">Currently in 2nd Year</p>
+              <!-- EDIT: add enrollment year here -->
+            </div>
+          </article>
+          <article class="card education-card">
+            <span class="education-dot" aria-hidden="true"></span>
+            <div class="education-entry">
+              <h3>Intermediate (Class 12th)</h3>
+              <p>Dr. Narendra Saraswati Vidya Niketan InterCollege</p>
+              <p class="education-detail">Passing year 2024</p>
+            </div>
+          </article>
+          <article class="card education-card">
+            <span class="education-dot" aria-hidden="true"></span>
+            <div class="education-entry">
+              <h3>High School (Class 10th)</h3>
+              <p>Dr. Narendra Saraswati Vidya Niketan InterCollege</p>
+              <p class="education-detail">Passing year 2022</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-heading">
+        <h2 id="experience-heading" class="section-title section-title-accent">Professional Experience</h2>
+        <!-- EDIT: update this entry when you have new professional experience. -->
+        <article class="card experience-card">
+          <div class="experience-heading">
+            <div>
+              <h3>TechAlpha</h3>
+              <p>Artificial Intelligence Intern</p>
+            </div>
+            <span class="experience-status">Selected / Offer Received</span>
+          </div>
+          <p>Selected for an Artificial Intelligence Internship at TechAlpha.</p>
+        </article>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" class="section-title section-title-accent">Get In Touch</h2>
+        <!-- EDIT: personalise this invitation when you are ready. -->
+        <p class="contact-subtitle">I'm open to internship opportunities, collaborations, and interesting projects.</p>
+        <div class="contact-layout">
+          <!-- EDIT: update your email, social links and location here. -->
+          <div class="contact-info" aria-label="Contact details">
+            <article class="card contact-card contact-card-email">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Email</h3>
+                <a href="mailto:utkarshsingh00712@gmail.com">utkarshsingh00712@gmail.com</a>
+              </div>
+            </article>
+            <article class="card contact-card contact-card-github">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.2-1.5 6.2-7A5.4 5.4 0 0 0 19 4.7 5 5 0 0 0 18.9 1S17.7.7 15 2.5a13.5 13.5 0 0 0-7 0C5.3.7 4.1 1 4.1 1A5 5 0 0 0 4 4.7a5.4 5.4 0 0 0-1.3 3.7c0 5.5 3.2 6.7 6.2 7A3.4 3.4 0 0 0 8 18.1V22"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>GitHub</h3>
+                <a href="https://github.com/utkarshsingh00712" target="_blank" rel="noopener noreferrer">github.com/utkarshsingh00712</a>
+              </div>
+            </article>
+            <article class="card contact-card contact-card-linkedin">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <path d="M8 10v7m0-10v.01M12 17v-7m0 3a3 3 0 0 1 6 0v4"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>LinkedIn</h3>
+                <a href="https://www.linkedin.com/in/utkarsh-singh-chandel-042bb4376/" target="_blank" rel="noopener noreferrer">linkedin.com/in/utkarsh-singh-chandel-042bb4376</a>
+              </div>
+            </article>
+            <article class="card contact-card contact-card-location">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="2.5"></circle>
+                </svg>
+              </span>
+              <div>
+                <h3>Location</h3>
+                <p>India</p>
+              </div>
+            </article>
+          </div>
+          <form class="card contact-form" action="#">
+            <!-- EDIT: Phase 9 adds validation, and later we connect Formspree or EmailJS -->
+            <div class="form-field">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" name="subject" type="text" placeholder="What would you like to discuss?">
+            </div>
+            <div class="form-field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button class="btn btn-primary" type="button">Send Message</button>
+            <p id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <!-- EDIT: update your footer details and links here. -->
+        <p class="footer-credit">Designed &amp; built by Utkarsh Singh Chandel</p>
+        <!-- EDIT: update this hardcoded year when needed. -->
+        <p class="footer-copyright">&copy; 2026 Utkarsh Singh Chandel</p>
+        <p class="footer-made">Made with HTML, CSS &amp; JavaScript</p>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="mailto:utkarshsingh00712@gmail.com">Email</a>
+          <a href="https://github.com/utkarshsingh00712" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a>
+          <a href="https://www.linkedin.com/in/utkarsh-singh-chandel-042bb4376/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a>
+          <a href="#home">Back to top</a>
+        </nav>
+      </div>
+    </footer>
+    <button class="back-to-top" type="button" aria-label="Back to top">
+      <span aria-hidden="true">↑</span>
+    </button>
+    <script src="js/script.js" defer></script>
+    <script type="module" src="js/background3d.js"></script>
+  </body>
+</html>
