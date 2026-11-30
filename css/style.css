@@ -9,6 +9,7 @@
   --blue: #38BDF8;
   --yellow: #FBBF24;
   --gradient: linear-gradient(135deg, var(--purple), var(--pink));
+  --gradient-strong: linear-gradient(135deg, #6D28D9, #BE185D);
 
   /* EDIT: change the font families here if you choose different Google Fonts. */
   --font-heading: "Poppins", sans-serif;
@@ -122,12 +123,31 @@ a {
 }
 
 a:hover {
-  color: var(--pink);
+  color: #BE185D;
 }
 
 :focus-visible {
-  outline: 3px solid var(--blue);
+  outline: 3px solid #0369A1;
   outline-offset: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 30;
+  top: 0.75rem;
+  left: 0.75rem;
+  transform: translateY(calc(-100% - 1rem));
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--text);
+  color: #FFFFFF;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+  color: #FFFFFF;
 }
 
 .container {
@@ -171,7 +191,7 @@ a:hover {
 }
 
 .btn-primary {
-  background: var(--gradient);
+  background: var(--gradient-strong);
   box-shadow: var(--shadow-soft);
   color: #FFFFFF;
 }
@@ -502,7 +522,7 @@ a:hover {
   }
 
   .menu-toggle:focus-visible + .menu-button {
-    outline: 3px solid var(--blue);
+    outline: 3px solid #0369A1;
     outline-offset: 4px;
   }
 
@@ -992,8 +1012,7 @@ a:hover {
 }
 
 .training-card p,
-.certificate-note,
-.certificate-detail {
+.certificate-note {
   margin: 0;
   color: var(--muted);
   font-size: 0.9rem;
@@ -1002,11 +1021,6 @@ a:hover {
 
 .certificate-note {
   font-size: 0.82rem;
-}
-
-.certificate-detail {
-  margin-top: 0.4rem;
-  font-size: 0.78rem;
 }
 
 .education-timeline {
@@ -1215,6 +1229,31 @@ a:hover {
   box-shadow: 0 0 0 3px rgb(124 58 237 / 16%);
 }
 
+.contact-form .btn:disabled {
+  transform: none;
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.character-count {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-align: right;
+}
+
+.honeypot-field {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .contact-form .btn {
   justify-self: start;
   cursor: pointer;
@@ -1224,6 +1263,14 @@ a:hover {
   min-height: 1.5em;
   margin: 0;
   color: var(--muted);
+}
+
+#form-status[data-state="success"] {
+  color: #166534;
+}
+
+#form-status[data-state="error"] {
+  color: #B91C1C;
 }
 
 .site-footer {
@@ -1340,7 +1387,7 @@ a:hover {
 }
 
 .back-to-top:focus-visible {
-  outline: 3px solid var(--blue);
+  outline: 3px solid #0369A1;
   outline-offset: 4px;
 }
 

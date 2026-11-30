@@ -17,13 +17,34 @@ const CONFIG = {
 const hero = document.querySelector("#home.hero");
 const background = document.querySelector("#bg3d");
 
-if (hero && background && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  import("three")
-    .then((THREE) => createScene(THREE))
-    .catch(() => {
-      // The CSS gradient remains visible if Three.js cannot be loaded.
-    });
+const saveDataEnabled = navigator.connection?.saveData === true;
+const reducedMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function startSceneWhenIdle() {
+  if (!hero || !background || reducedMotionPreference.matches || saveDataEnabled) {
+    return;
+  }
+
+  const startScene = () => {
+    if (reducedMotionPreference.matches || saveDataEnabled) {
+      return;
+    }
+
+    import("three")
+      .then((THREE) => createScene(THREE))
+      .catch(() => {
+        // The CSS gradient remains visible if Three.js cannot be loaded.
+      });
+  };
+
+  if ("requestIdleCallback" in window) {
+    window.requestIdleCallback(startScene, { timeout: 2000 });
+  } else {
+    window.setTimeout(startScene, 250);
+  }
 }
+
+startSceneWhenIdle();
 
 function createScene(THREE) {
   let renderer;
